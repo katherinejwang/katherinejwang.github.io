@@ -1,0 +1,33 @@
+:root {
+  --bg: #f5f5f4;
+  --text: #1c1917;
+  --muted: #57534e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: radial-gradient(circle at top left, #fffbeb, var(--bg));
+  color: var(--text);
+}
+
+header,
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.6;
+}
